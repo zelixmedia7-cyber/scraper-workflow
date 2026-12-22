@@ -1,0 +1,9 @@
+name: Scrape page title
+on:
+  workflow_dispatch:
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch page title
+        run: curl -s https://example.com | grep -o "<title>.*</title>"
